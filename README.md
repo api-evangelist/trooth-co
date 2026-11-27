@@ -1,4 +1,4 @@
-# trooth-co
+# Trooth
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -65,4 +65,142 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 trooth-co is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trooth.co/
+
+**Areas:** Trust · Infrastructure · Cybersecurity · AI · Data
+
+## Trooth on APIs.io
+
+Everything profiled for Trooth is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trooth-co/](https://apis.io/providers/trooth-co/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Trooth Legal API](https://apis.io/apis/trooth-co/trooth-co-legal-api/) — The Legal API from Trooth, for legal.
+- [Trooth Mobile API](https://apis.io/apis/trooth-co/trooth-co-mobile-api/) — The Mobile API from Trooth, for mobile.
+- [Trooth Network API](https://apis.io/apis/trooth-co/trooth-co-network-api/) — The Network API from Trooth, for network.
+- [Trooth Problems API](https://apis.io/apis/trooth-co/trooth-co-problems-api/) — The Problems API from Trooth, for problems.
+- [Trooth Public Mesh API](https://apis.io/apis/trooth-co/trooth-co-public-mesh-api/) — The Public Mesh API from Trooth, for public mesh.
+- [Trooth Version API](https://apis.io/apis/trooth-co/trooth-co-version-api/) — The Version API from Trooth, for version.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Trooth Co Webhooks](https://apis.io/asyncapis/trooth-co/trooth-co-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trooth Agentic Access](https://apis.io/agentic-access/trooth-co/trooth-co-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Trooth Network batch check response, version 1](https://apis.io/schemas/trooth-co/trooth-co-network-batch/)
+- [Trooth Network change feed page, version 1](https://apis.io/schemas/trooth-co/trooth-co-network-changes/)
+- [NetworkProfileV1](https://apis.io/schemas/trooth-co/trooth-co-network-profile-v1/)
+- [Trooth Network discovery response, version 1](https://apis.io/schemas/trooth-co/trooth-co-network-search/)
+- [Trooth problem catalog, version 1](https://apis.io/schemas/trooth-co/trooth-co-problem-catalog/)
+- [PublicMesh](https://apis.io/schemas/trooth-co/trooth-co-public-mesh/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trooth Co Context](https://apis.io/jsonld/trooth-co/trooth-co-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trooth API Rules](https://apis.io/rules/trooth-co/trooth-co-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trooth Authentication](https://apis.io/security/trooth-co/trooth-co-authentication/)
+- [Trooth Domain Security](https://apis.io/security/trooth-co/trooth-co-domain-security/)
+- [Trooth Trust Center](https://apis.io/security/trooth-co/trooth-co-trust-center/)
+- [Trooth Vulnerability Disclosure](https://apis.io/security/trooth-co/trooth-co-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trooth.co/)
+- [Documentation](https://trooth.co/docs)
+- [Getting started](https://trooth.co/docs/quickstart)
+- [API reference](https://trooth.co/docs/api)
+- [Support](https://trooth.co/contact/support)
+- [Changelog](https://trooth.co/changelog)
+- [Security](https://trooth.co/security)
+- [Compliance](https://trust.trooth.co/)
+- [Terms of service](https://trooth.co/terms)
+- [Privacy policy](https://trooth.co/privacy)
+- [GitHub](https://github.com/troothllc)
+
+## API Evangelist rating
+
+**Kin Score 62.5** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 66.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 68.3 |
+| Access clarity | 40.4 |
+
+**Agent readiness 52.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trooth-co/](https://apis.io/providers/trooth-co/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trooth: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trooth-co/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
